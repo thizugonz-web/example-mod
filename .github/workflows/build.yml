@@ -6,8 +6,8 @@ on:
 
 jobs:
   build:
-    uses: geode-sdk/build-geode-mod/.github/workflows/main.yml@v5
+    uses: geode-sdk/build-geode-mod/.github/workflows/main.yml@main
     with:
       sdk: latest
-      platforms: android64
+      android64: true
       
